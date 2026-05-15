@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+dist/
+build/
+.cache/
+
+# npm
+npm-debug.log*
+.npm/
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# IDEs and other
+.idea/
+.vscode/
+.DS_Store
